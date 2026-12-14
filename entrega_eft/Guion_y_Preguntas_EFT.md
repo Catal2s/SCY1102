@@ -21,13 +21,12 @@ La nota es individual y las preguntas son cruzadas. Cada integrante expone una p
 | 11 | Cierre ejecutivo | Conclusión | 0:20 | Integrante 1 |
 | | **Total** | | **10:00** | |
 
-## Antes de presentar (pendientes del equipo)
+## Antes de presentar (decisiones cerradas)
 
-1. **Retroalimentación docente.** Agregar en las notas de la lámina 10 los comentarios reales del profesor en EV1, EV2 y Unidad 3, y qué se cambió en respuesta. El enunciado lo exige.
-2. **Validación de requerimientos.** Si el docente actuó como cliente en alguna revisión, decirlo en la lámina 2 con la fecha.
-3. **Decisión T4.** Confirmar entre todos la decisión sobre el duplicado: conservar las 1.338 filas y mantener el duplicado agrupado. Después, anotarla en la bitácora.
-4. **Ley 21.719.** Confirmar con el material del curso que se puede citar. Modifica la Ley 19.628, crea la Agencia de Protección de Datos Personales y aumenta las sanciones.
-5. **Supuestos financieros.** La cartera de 5.000 afiliados y el tipo de cambio de CLP 950 por USD son supuestos del equipo. Hay que decirlo así si preguntan.
+1. **T4 (decidido).** Conservar las 1.338 filas y mantener el duplicado agrupado, como ya hace la partición. La lámina 8 no se cambia; queda pendiente el registro formal en la bitácora.
+2. **Ley aplicable (decidido).** Hoy rige la Ley 19.628. La Ley 21.719 la reforma y rige desde el **15-10-2027** por la postergación de la Ley 21.855 (23-11-2026). Citar ambas con fecha; no decir que la 21.719 ya rige.
+3. **Supuestos financieros.** La cartera de 5.000 afiliados y el tipo de cambio de CLP 950 por USD son supuestos del equipo. Decirlo así si preguntan.
+4. **Retroalimentación.** No tenemos comentarios escritos del docente a mano; la lámina 10 ya resume los ajustes. Si preguntan, responder con esa lista.
 
 ## Cifras que hay que saber de memoria
 
@@ -47,6 +46,12 @@ La nota es individual y las preguntas son cruzadas. Cada integrante expone una p
 - **¿Cómo se validan con el cliente?** Cada requerimiento tiene un criterio de aceptación medible. Se revisa con la aseguradora en las puertas H1 y H3 y queda registrado en un acta.
 - **¿Por qué el alcance terminó en un prototipo?** El dataset es público y no permite acreditar consentimiento. Sin H1 no se despliega, por eso el despliegue (F4) quedó condicionado.
 - **¿Qué queda fuera del alcance y por qué?** Aceptar o rechazar afiliados, cotizar sin revisión humana y usar sexo o región. Son decisiones con alto riesgo ético y legal.
+
+### Legal y datos
+- **¿Qué ley aplica hoy?** La Ley 19.628. La 21.719 aún no rige: se postergó al 15-10-2027 por la Ley 21.855.
+- **¿La 21.719 es una ley nueva?** No: modifica íntegramente la 19.628, que pasa a llamarse "Ley sobre protección de los datos personales". Crea la Agencia de Protección de Datos y sube las sanciones.
+- **¿Por qué la citan si no rige?** Porque el piloto y la operación caen después de esa fecha; diseñamos con el estándar más exigente.
+- **¿El modelo decide solo?** No. Estima costos; cualquier uso que afecte a un afiliado pasa por revisión humana (R6).
 
 ### Metodología
 - **¿Por qué CRISP-DM y no Scrum puro?** El proyecto sigue un ciclo de datos con fases claras. Agregamos ciclos ágiles de 2 semanas porque el resultado del modelo es incierto, y puertas de control porque los datos son sensibles.
@@ -82,3 +87,4 @@ La nota es individual y las preguntas son cruzadas. Cada integrante expone una p
 - **¿Cómo controlaron el avance?** Con GitHub (una rama por integrante), un monitor de tareas con semáforo y una bitácora de desviaciones.
 - **¿Cuál es el avance real?** 75% de las tareas técnicas de la Semana 13 y 30% de los entregables E1–E5 (E2 completo y E3 a la mitad).
 - **¿Qué harían distinto?** Registrar las horas cada semana con un responsable por tarea, y pedir datos con consentimiento desde la semana 1.
+- **¿Qué cambiaron a partir de la retroalimentación?** La lámina 10 resume los ajustes: matriz de riesgos con probabilidad e impacto, costo-beneficio con punto de equilibrio, auditoría por subgrupos, criterios de aceptación y estado, y segmentos tabaquismo × IMC. No tenemos comentarios escritos adicionales.
